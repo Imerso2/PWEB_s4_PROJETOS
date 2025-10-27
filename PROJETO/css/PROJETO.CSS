@@ -1,0 +1,208 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --cor-principal: #7063F0;
+    --cor-principal-clara: #D7D3FF;
+    --cor-principal-mais-clara: #E7E5FF;
+    --cor-cinza-1: #2D2D2D;
+    --cor-cinza-2: #555555;
+    --fundo: #F3F2FF;
+}
+
+body {
+    max-width: 1920px;
+    background-color: var(--fundo);
+}
+
+header {
+    display: block;
+    background-color: var(--fundo);
+    border-bottom: 1px solid var(--cor-principal-clara);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 40px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+header h2 {
+    color: var(--cor-principal);
+}
+
+.barra-tarefas{
+    display: flex;
+    justify-content: center;
+    max-width: 965px;
+    margin: auto;
+    padding-top: 20px;
+    padding-bottom: 50px;
+    border-bottom: 1px solid var(--cor-principal-clara);
+}
+
+.barra-tarefas h3{
+    font-weight: 600;
+}
+
+.barra-tarefas input{
+    background-color: var(--cor-principal-mais-clara);
+    color: var(--cor-principal);
+    width: 784px;
+    height: 60px;
+    border: 1px solid var(--cor-principal);
+    border-radius: 12px;
+    font-size: 15px;
+    text-indent: 18px;
+    margin-top: 18px;
+    margin-right: 10px;
+}
+
+.barra-tarefas input:focus {
+    outline: var(--cor-principal);
+}
+
+.barra-tarefas input::placeholder{
+    color: var(--cor-principal);
+}
+
+button {
+    display: inline-block;
+    border: 0;
+    cursor: pointer;
+    font-family: "Poppins";
+    background-color: var(--cor-principal);
+    color: white;
+    border-radius: 12px;
+    width: 124px;
+    height: 60px;
+    text-align: center;
+    line-height: 60px;
+    font-size: 16px;
+}
+
+main {
+    display: block;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    max-width: 965px;
+    margin: auto;
+    padding-top: 20px;
+    padding-bottom: 50px;
+}
+
+.tarefas {
+    display: flex;
+    padding: 20px;
+    padding-bottom: 0px;
+    justify-content: space-between;
+}
+
+.tarefas h3, .tarefas h4 {
+    font-weight: 600;
+}
+
+.tarefas h4 {
+    margin-top: auto;
+    margin-bottom: auto;
+}
+
+.tarefas p {
+    color: var(--cor-cinza-2);
+}
+
+.tarefas strong {
+    color: #02AF75;
+    font-weight: 600;
+}
+
+.caixa-tarefa {
+    margin: auto;
+    margin-top: 20px;
+    display: flex;
+    max-width: 900px;
+    padding: 18px;
+    justify-content: space-between;
+    background-color: var(--cor-principal-mais-clara);
+    border: 1px solid var(--cor-principal);
+    border-radius: 13px;
+}
+
+.caixa-tarefa i{
+    margin-top: auto;
+    margin-bottom: auto;
+    margin-right: 5px;
+    cursor: pointer;
+}
+
+.conteudo-tarefa{
+    display: flex;
+}
+
+input[type="checkbox"]{
+    appearance: none;
+    -webkit-appearance: none;
+    background-color: #fff;
+    border: 2px solid var(--cor-principal);
+    width: 22px;
+    height: 22px;
+    border-radius: 4px;
+    cursor: pointer;
+    position: relative;
+    margin-top: auto;
+    margin-bottom: auto;
+}
+
+input[type="checkbox"]:checked{
+    background-color: #02AF75;
+    border: 2px solid #00895c;
+}
+
+input[type="checkbox"]:checked::after {
+    content: "";
+    position: absolute;
+    left: 6px;
+    top: 0px;
+    width: 6px;
+    height: 12px;
+    border: solid white;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+}
+
+.texto-tarefa {
+    margin-left: 20px;
+    color: var(--cor-principal);
+}
+
+.texto-tarefa h4 {
+    font-weight: 500;
+    font-size: 18px;
+}
+
+.texto-tarefa p {
+    color: var(--cor-cinza-2);
+}
+
+.vazio {
+    margin: auto;
+    margin-top: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 965px;
+    padding: 20px;
+}
+
+.vazio strong {
+    font-weight: 600;
+}
+
+#emoji {
+    width: 55px;
+    font-size: 40px;
+    display: inline-block;
+}
